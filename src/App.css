@@ -1,38 +1,200 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* Main App */
 .App {
-  text-align: center;
+    min-height: 100vh;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Login Container */
+.login.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Login Card */
+.login-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Login Logo */
+.login-logo {
+    width: 65px;
+    height: 65px;
+    background: #667eea;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+    font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+/* Login Heading */
+.login-card h1 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 12px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Login Subtitle */
+.login-subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Google Login Button */
+.google-login-btn {
+    width: 100%;
+    padding: 13px 18px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Google Logo */
+.google-login-btn img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* Google Button Hover */
+.google-login-btn:hover:not(:disabled) {
+    background: #f5f5f5;
+    border-color: #aaa;
+}
+
+/* Disabled Button */
+.google-login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Error Message */
+.login-error {
+    color: #e53935;
+    font-size: 13px;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* Login Footer */
+.login-footer {
+    margin-top: 30px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* Dashboard */
+.dashboard {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+    background: #f5f7ff;
+}
+
+/* Dashboard Heading */
+.dashboard h1 {
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Profile Picture */
+.profile-picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #667eea;
+    margin-bottom: 20px;
+}
+
+/* Dashboard Email */
+.dashboard p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+/* Logout Button */
+.logout-btn {
+    padding: 12px 35px;
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Logout Hover */
+.logout-btn:hover {
+    background: #c62828;
+}
+
+/* Loading Screen */
+.loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 20px;
+    }
+
+    .login-card h1 {
+        font-size: 24px;
+    }
+
+    .dashboard h1 {
+        font-size: 23px;
+    }
 }
